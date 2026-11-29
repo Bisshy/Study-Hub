@@ -38,6 +38,12 @@
 
 Built with **Ionic Angular** and powered by **Supabase**, Study Hub provides a responsive experience across web and Android devices.
 
+## 🌐 Live Demo
+
+Try Study Hub directly in your browser:
+
+**[Launch Study Hub](https://bisshy.github.io/Study-Hub/)**
+
 ## 📸 App Screenshots
 
 Here are some previews of the Study Hub application.
